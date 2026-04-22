@@ -1156,3 +1156,58 @@ footer { animation: fadeUp 0.5s ease 0.65s both; }
   opacity: 0.6;
   flex-shrink: 0;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #eee6dd;
+    --paper: #141210;
+    --warm-gray: #2b2622;
+    --muted: #b7ada4;
+    --accent-amber: #d58a59;
+    --accent-sage: #7f9f88;
+    --accent-slate: #8ea0b1;
+    --accent-rose: #cc7b7b;
+    --status-active: #7fb08a;
+    --status-cooling: #d2a64a;
+    --status-abandoned: #d07a7a;
+    --card-bg: #1b1815;
+    --shadow: rgba(0, 0, 0, 0.32);
+  }
+
+  body::before {
+    opacity: 0.02;
+  }
+
+  .page-chip,
+  .deferred-item,
+  .archive-item {
+    border-color: rgba(183, 173, 164, 0.12);
+  }
+
+  .chip-action:hover,
+  .update-banner-dismiss:hover {
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  .action-btn.primary {
+    background: #eee6dd;
+    color: #141210;
+    border-color: #eee6dd;
+  }
+
+  .toast {
+    background: #eee6dd;
+    color: #141210;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+  }
+
+  .archive-search {
+    background: var(--card-bg);
+    color: var(--ink);
+    border-color: var(--warm-gray);
+  }
+
+  .archive-search::placeholder {
+    color: var(--muted);
+  }
+}
